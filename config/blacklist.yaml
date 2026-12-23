@@ -1,0 +1,6 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Operator-maintained exclusions (e.g. announced delistings). Symbols listed here are never quoted.
+# Example:
+#   symbols:
+#     - XYZUSDT   # delisting announced 2026-10-01
+symbols: []
